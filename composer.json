@@ -27,18 +27,18 @@
     },
     "require": {
         "php": "^8.2",
-        "hyperf/config": "~3.1.0",
-        "hyperf/stringable": "~3.1.0",
-        "hyperf/contract": "~3.1.0",
-        "hyperf/collection": "~3.1.0",
-        "hyperf/context": "~3.1.0",
-        "hyperf/database": "~3.1.0",
-        "hyperf/di": "~3.1.0",
-        "hypervel/broadcasting": "^0.3",
-        "hypervel/support": "^0.3",
-        "hypervel/mail": "^0.3",
-        "hypervel/queue": "^0.3",
-        "hypervel/object-pool": "^0.3"
+        "hyperf/config": "3.2.x-dev",
+        "hyperf/stringable": "3.2.x-dev",
+        "hyperf/contract": "3.2.x-dev",
+        "hyperf/collection": "3.2.x-dev",
+        "hyperf/context": "3.2.x-dev",
+        "hyperf/database": "3.2.x-dev",
+        "hyperf/di": "3.2.x-dev",
+        "hypervel/broadcasting": "dev-edge-hyperf3.2",
+        "hypervel/support": "dev-edge-hyperf3.2",
+        "hypervel/mail": "dev-edge-hyperf3.2",
+        "hypervel/queue": "dev-edge-hyperf3.2",
+        "hypervel/object-pool": "dev-edge-hyperf3.2"
     },
     "config": {
         "sort-packages": true
